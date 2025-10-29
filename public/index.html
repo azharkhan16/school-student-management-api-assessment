@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Management</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="container">
+<h1>School Student Management</h1>
+
+
+<section class="form-section">
+<h2>Add / Update Student</h2>
+<form id="studentForm">
+<label>Id: <input type="number" id="id" required /></label>
+<label>Name: <input type="text" id="name" required /></label>
+<label>CGPA: <input type="text" id="cgpa" required /></label>
+<div class="buttons">
+<button type="submit">Add Student</button>
+<button type="button" id="updateBtn">Update Student</button>
+</div>
+</form>
+</section>
+
+
+<section class="list-section">
+<h2>Students</h2>
+<button id="refreshBtn">Refresh List</button>
+<ul id="studentsList"></ul>
+</section>
+</div>
+
+
+<script src="/script.js"></script>
+</body>
+</html>
